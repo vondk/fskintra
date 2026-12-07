@@ -124,6 +124,7 @@ ingen tidsgrænse. fskintra behandler alt, siden viser, hver gang:
 | --- | --- | --- |
 | Forside (`frp`) | Alle opslag på opslagstavlen | Til skolen fjerner opslaget - ofte måneder |
 | Beskeder (`msg`) | Listen af samtaler. Er den seneste besked i en tråd ny, hentes **hele** tråden | Så længe tråden står på listen; en tråd kan være flere år gammel |
+| Kontaktbog (`cbk`) | De nyeste noter (første side) med svar. Første gang afsnittet kører, sendes kun noter fra de seneste 14 dage; ældre markeres blot som set | Så længe noten står på første side |
 | Dokumenter (`doc`) | Alle dokumenter i klassens mappe og undermapper | Til de slettes - typisk hele skoleforløbet |
 | Billeder (`pht`) | Alle album og alle billeder i dem | Til de slettes - typisk hele skoleforløbet |
 | Ugeplaner (`pln`), lektier (`hwk`) | De uger, siden viser | Få uger |

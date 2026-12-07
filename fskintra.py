@@ -10,6 +10,7 @@ import skoleintra.schildren
 import skoleintra.snotifications
 import skoleintra.pgFrontpage
 import skoleintra.pgContacts
+import skoleintra.pgContactBook
 import skoleintra.pgDialogue
 import skoleintra.pgDocuments
 import skoleintra.pgHomework
